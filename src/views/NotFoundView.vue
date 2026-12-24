@@ -1,6 +1,6 @@
 <template>
-    <div>
-        Not Found
+    <div class="text-display-small font-weight-bold">
+       404 Route Not Found
     </div>
 </template>
 
